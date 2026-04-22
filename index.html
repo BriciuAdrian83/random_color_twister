@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twister Master</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="settings">
+        <input type="text" id="player-name" placeholder="Nume jucător">
+        <button onclick="addPlayer()">Adaugă Jucător</button>
+        <div class="timer-config">
+            Secunde: <input type="number" id="timer-input" value="8" min="2" style="width: 50px;">
+            <button onclick="updateTimer()">Setează Timp</button>
+        </div>
+        <div id="player-list-ui"></div>
+    </div>
+
+    <hr>
+
+    <div class="game-display">
+        <h1>
+            <span id="persoana" class="strong-text">---</span> pune 
+            <span id="body-part" class="strong-text">---</span> 
+            <span id="left-or-right" class="strong-text">---</span> pe:
+        </h1>
+        <div class="color-box"></div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
